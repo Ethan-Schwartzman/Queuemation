@@ -13,3 +13,7 @@ Initial release
 ## [0.2.0] - 2026-1-29
 
 Fixed a bug where cancelling an `AnimationQueue` would not cancel the active animation.
+
+## [0.3.0] - 2026-9-15
+
+Fixed an issue where queues could not be nested.

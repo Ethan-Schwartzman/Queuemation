@@ -10,6 +10,15 @@ namespace QueuemationPackage
         protected abstract void HandleAdd(IPlayable queuemation);
 
         /// <summary>
+        /// Adds a nested queuemation.
+        /// </summary>
+        /// <param name="queuemation">The queuemation to be executed</param>
+        public void Add(IPlayable queuemation)
+        {
+            HandleAdd(queuemation);
+        }
+
+        /// <summary>
         /// Adds a function to the queuemation.
         /// </summary>
         /// <param name="action">The function to be executed</param>
