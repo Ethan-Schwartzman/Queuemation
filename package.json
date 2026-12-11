@@ -7,7 +7,7 @@
 	"description": "Queuemation is an asynchronous function sequencing system targeted towards animations for turn-based and card games.",
 	"dependencies": {
 		"com.unity.test-framework": "1.6.0",
-		"com.cysharp.unitask": "2.5.10"
+		"com.cysharp.unitask": "2.5.11"
 	},
 	"author": {
 		"name": "Ethan Schwartzman",
