@@ -6,6 +6,7 @@ namespace QueuemationPackage
 {
     public class LiveQueue : Waitable
     {
+        public int Count => queuemations.Count;
         private Queue<IPlayable> queuemations;
         private bool live = false;
 
@@ -41,6 +42,7 @@ namespace QueuemationPackage
         private async UniTask RunLive()
         {
             live = true;
+            Status = QueuemationStatus.IN_PROGRESS;
 
             while (queuemations.Count > 0)
             {
@@ -50,6 +52,7 @@ namespace QueuemationPackage
             }
 
             live = false;
+            Status = QueuemationStatus.COMPLETED;
         }
         
 

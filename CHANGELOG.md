@@ -17,3 +17,7 @@ Fixed a bug where cancelling an `AnimationQueue` would not cancel the active ani
 ## [0.3.0] - 2026-9-15
 
 Fixed an issue where queues could not be nested.
+
+## [0.3.1] - 2026-12-10
+
+Updated the UniTask dependecy to work with new versions of Unity. Added a statuses and a count to LiveQueue. 
